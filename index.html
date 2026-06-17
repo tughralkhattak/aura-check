@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>aura check ✦ what's your aura?</title>
+  <meta name="description" content="Take the aura test and reveal your aura points, vibe color and aesthetic. Screenshot and share your aura card." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+
+  <main class="app">
+    <!-- START SCREEN -->
+    <section id="screen-start" class="screen active">
+      <div class="orb">✦</div>
+      <h1 class="title">what's your<br /><span class="grad">aura?</span></h1>
+      <p class="subtitle">8 questions. one very real result. screenshot &amp; post it.</p>
+      <button class="btn primary" id="btn-start">read my aura →</button>
+      <p class="tiny">no sign-up · no cap · 100% vibes</p>
+    </section>
+
+    <!-- QUIZ SCREEN -->
+    <section id="screen-quiz" class="screen">
+      <div class="progress-wrap">
+        <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+        <span class="progress-text" id="progress-text">1 / 8</span>
+      </div>
+      <h2 class="question" id="question-text">question</h2>
+      <div class="options" id="options"></div>
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="screen-result" class="screen">
+      <div class="card" id="aura-card">
+        <div class="card-glow" id="card-glow"></div>
+        <span class="card-tag">✦ aura check</span>
+        <div class="card-emoji" id="result-emoji">🔮</div>
+        <h2 class="card-name" id="result-name">Aura</h2>
+        <div class="card-points">
+          <span id="result-points">0</span><small>aura points</small>
+        </div>
+        <p class="card-blurb" id="result-blurb">blurb</p>
+        <div class="stats" id="result-stats"></div>
+        <div class="card-foot">aura.check · find yours</div>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn primary" id="btn-save">⬇ save my aura card</button>
+        <button class="btn ghost" id="btn-share">↗ share</button>
+        <button class="btn ghost" id="btn-retry">↺ try again</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
